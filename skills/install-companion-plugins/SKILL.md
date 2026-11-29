@@ -18,6 +18,7 @@ The career plugin deliberately does not reimplement transcription, scheduling, e
 | `email-skills` | Send outreach emails from personal or business address. | `send-outreach` |
 | `social-feedback` | Reddit / HN / Trustpilot / YouTube discourse for company sentiment. | `brief-glassdoor-signal`, `brief-cultural-fit`, `brief-recruitment-profile` |
 | `decision-evaluation-framework` | Multi-lens evaluation of offers, pivots, big career calls. | `compare-offer`, optional in `meeting-prep` |
+| `resume-typesetter` | Renders the tailored resume as a typeset PDF. | resume and application steps |
 
 ## When to invoke
 
@@ -37,7 +38,7 @@ For each not-installed plugin, show:
 
 - Name.
 - One-line "what it unlocks here."
-- Recommendation level: **strongly recommended** (transcription, schedule-manager, email-skills, social-feedback) or **optional** (decision-evaluation-framework).
+- Recommendation level: **strongly recommended** (transcription, schedule-manager, email-skills, social-feedback) or **optional** (decision-evaluation-framework, resume-typesetter).
 
 Use `AskUserQuestion` per plugin: `Install {{plugin}}? (yes / no / later)`.
 

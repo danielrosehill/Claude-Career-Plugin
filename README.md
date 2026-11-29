@@ -79,3 +79,8 @@ This plugin absorbs and dedupes three prior template repos:
 - `Claude-Career-Planning-Template` → `template/career-planning/` + CPD/skills/review primitives
 - `Claude-Job-Search-Strategist` → `template/job-search/` + application/resume/interview primitives + `application-data-manager` agent
 - `Claude-Salary-Research-Agent` → `template/salary-research/` + salary-benchmark primitive
+
+## Complementary plugins
+
+- [`resume-typesetter`](https://github.com/danielrosehill/Claude-Resume-Typesetter-Plugin): renders the tailored resume. The full companion list (transcription, scheduling, email, sentiment, decisions) is in skill `install-companion-plugins`.
+
