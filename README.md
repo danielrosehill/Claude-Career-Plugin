@@ -27,6 +27,7 @@ Part of the [danielrosehill Claude Code marketplace](https://github.com/danielro
 - `/career:tailor-resume` — JD-tailored resume variant (no fabrication)
 - `/career:cover-letter` — grounded cover-letter draft
 - `/career:interview-prep` — round-specific prep brief
+- `/career:job-exists` — describe a job you imagine; find whether it exists, its names, where, pay, demand, skills and your fit, as a Typst PDF and/or MP3 brief (needs the `modular-research` plugin's renderers)
 
 **Agents:**
 - `career-strategist` — multi-step planning subagent
